@@ -2,7 +2,7 @@
 
 ## Project Title
 
-**Supply Chain Analytics: Exploratory Data Analysis and Operational Insights**
+**Supply Chain Analytics: Exploratory Data Analysis and Operational Insights** 
 by Samman Das, 5th Sem, Computer Science & Engineering Department
 
 ## Brief Problem Statement
